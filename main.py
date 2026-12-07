@@ -3,75 +3,80 @@ student = input("Students name: ") # The student name
 
 # Get the input variables
 course1_name = input("first course: ") # the course name
-marks1 = int(input(f"Enter marks for {course1_name}: ")) # get the marks
+marks1 = float(input(f"Enter marks for {course1_name}: ")) # get the marks
+ 
+#Putting a limit on the marks one can enter; between 0 and 100
+while marks1 < 0 or marks1 > 100:
+    print("Invalid input. Marks must be between 0 and 100")
+    marks1 = float(input(f"Enter marks for {course1_name}: "))
 
-if marks1 < 0 or marks1 > 100:
-    print("Invalid input")
-else:
 # Grade evaluation
-   if marks1 >= 90 and marks1 <= 100:
+if marks1 >= 90 and marks1 <= 100:
     print("Grade A+: Pass")
-   elif marks1 >= 80 and marks1 < 90:
-    print("Grade A: Pass")
-   elif marks1 >= 70 and marks1 < 80:
+elif marks1 >= 80 and marks1 < 90:
+     print("Grade A: Pass")
+elif marks1 >= 70 and marks1 < 80:
     print("Grade B: Pass")
-   elif marks1 >= 60 and marks1 < 70:
+elif marks1 >= 60 and marks1 < 70:
     print("Grade C: Pass")
-   elif marks1 >= 50 and marks1 < 60:
+elif marks1 >= 50 and marks1 < 60:
     print("Grade D: Pass")
-   else:
+else:
     print("Grade E: Fail")
 
 
 course2_name = input("second course: ") # the course name
-marks2 = int(input(f"Enter marks for {course2_name}: ")) # get the marks
+marks2 = float(input(f"Enter marks for {course2_name}: ")) # get the marks
 
-if marks2 < 0 or marks2 > 100:
-    print("Invalid input")
-else:
+#Putting a limit on the marks one can enter; between 0 and 100
+while marks2 < 0 or marks2 > 100:
+    print("Invalid input. Marks must be between 0 and 100")
+    marks2 = float(input(f"Enter marks for {course2_name}: "))
 
 # Grade evaluation
-  if marks2 >= 90 and marks2 <= 100:
+if marks2 >= 90 and marks2 <= 100:
     print("Grade A+: Pass")
-  elif marks2 >= 80 and marks2 < 90:
+elif marks2 >= 80 and marks2 < 90:
     print("Grade A: Pass")
-  elif marks2 >= 70 and marks2 < 80:
+elif marks2 >= 70 and marks2 < 80:
     print("Grade B: Pass")
-  elif marks2 >= 60 and marks2 < 70:
+elif marks2 >= 60 and marks2 < 70:
     print("Grade C: Pass")
-  elif marks2 >= 50 and marks2 < 60:
+elif marks2 >= 50 and marks2 < 60:
     print("Grade D: Pass")
-  else:
+else:
     print("Grade E: Fail")
 
 course3_name = input("third course: ") # the course name
-marks3 = int(input(f"Enter marks for {course3_name}: ")) # get the marks
+marks3 = float(input(f"Enter marks for {course3_name}: ")) # get the marks
 
-if marks3 < 0 or marks3 > 100:
-    print("Invalid input")
-else:
+# Putting the limit on the marks one can enter;between 0 and 100
+while marks3 < 0 or marks3 > 100:
+    print("Invalid input. Marks must be between 0 and 100")
+    marks3 = float(input(f"Enter marks for {course3_name}: "))
+
 # Grade evaluation
-  if marks3 >= 90 and marks3 <= 100:
+if marks3 >= 90 and marks3 <= 100:
     print("Grade A+: Pass")
-  elif marks3>= 80 and marks3 < 90:
+elif marks3>= 80 and marks3 < 90:
     print("Grade A: Pass")
-  elif marks3 >= 70 and marks3 < 80:
+elif marks3 >= 70 and marks3 < 80:
     print("Grade B: Pass")
-  elif marks3 >= 60 and marks3 < 70:
+elif marks3 >= 60 and marks3 < 70:
     print("Grade C: Pass")
-  elif marks3 >= 50 and marks3 < 60:
+elif marks3 >= 50 and marks3 < 60:
     print("Grade D: Pass")
-  else:
+else:
     print("Grade E: Fail")
 
 
 # Calculate the average score
-  average_score = marks1 + marks2 + marks3 / 3
+average_score = (marks1 + marks2 + marks3) / 3
 
 # pass_mark threshold
 pass_mark = 50
 
-print("average_score: ", average_score)
+print("Average: ", average_score)
 
 # Overall verdict
 if average_score >= pass_mark:
